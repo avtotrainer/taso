@@ -1,0 +1,216 @@
+<!doctype html>
+<html lang="ka">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ანასტასია შარაშიძე — პორტფოლიო</title>
+  <meta name="description" content="ანასტასია შარაშიძის პორტფოლიო: საზაფხულო სკოლის პროექტები, უნარები და კონტაქტი." />
+  <meta name="author" content="ანასტასია შარაშიძე" />
+  <meta name="theme-color" content="#7c3aed" />
+  <link rel="icon" href="assets/favicon.png" />
+  <!-- Open Graph -->
+  <meta property="og:title" content="ანასტასია შარაშიძე — პორტფოლიო" />
+  <meta property="og:description" content="Linux · GitHub Pages · Bash · WSLg" />
+  <meta property="og:type" content="website" />
+
+  <style>
+    /* ===== Theme: Cool Violet / Indigo ===== */
+    :root{
+      --bg: #0f1021;          /* ღრმა მუქი ლურჯი */
+      --bg-2:#1b1c38;         /* უფრო 밝 उज */
+      --ink:#e6e7ee;          /* ღია ტექსტი */
+      --muted:#a7a9be;        /* რბილი ტექსტი */
+      --card:#161734;         /* ბარათის ფონი */
+      --brand:#7c3aed;        /* იასამნისფერი */
+      --brand-2:#22d3ee;      /* ცივი ცისფერი აქცენტი */
+      --ring:#a78bfa;         /* focus outline */
+      --maxw: 1080px; --r: 18px;
+      --shadow: 0 18px 40px rgba(2,6,23,.35);
+    }
+
+    *{box-sizing:border-box}
+    html,body{height:100%}
+    body{
+      margin:0; color:var(--ink);
+      background:
+        radial-gradient(1200px 700px at -10% -20%, #22235a, transparent 60%),
+        radial-gradient(900px 600px at 110% 0%, #0b728550, transparent 55%),
+        linear-gradient(160deg, var(--bg), var(--bg-2));
+      font:16px/1.6 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans", Arial;
+    }
+    a{color:var(--brand-2); text-decoration:none}
+    a:hover{text-decoration:underline}
+    .container{max-width:var(--maxw); margin:0 auto; padding:0 20px}
+    .muted{color:var(--muted)}
+
+    /* Header */
+    header{position:sticky; top:0; z-index:10; backdrop-filter: blur(6px); background:#0f1021bf; border-bottom:1px solid #2a2b55}
+    nav{display:flex; align-items:center; justify-content:space-between; padding:14px 0}
+    .logo{font-weight:900; letter-spacing:.4px}
+    .nav{display:flex; gap:16px; flex-wrap:wrap}
+    .btn{
+      display:inline-flex; align-items:center; gap:8px; cursor:pointer;
+      background:linear-gradient(135deg, var(--brand), #5b21b6);
+      color:#fff; border:0; padding:10px 14px; border-radius:12px; font-weight:700; box-shadow:var(--shadow)
+    }
+    .btn.ghost{
+      background:transparent; color:var(--ink);
+      border:1px solid #3b3c6e; box-shadow:none
+    }
+
+    /* Hero (Photo left) */
+    .hero{padding:56px 0 24px}
+    .hero-wrap{
+      display:grid; grid-template-columns: .9fr 1.1fr; gap:26px; align-items:center
+    }
+    .photo{
+      aspect-ratio:1/1; border-radius:22px; overflow:hidden;
+      border:2px solid #4338ca; box-shadow:var(--shadow)
+    }
+    .photo img{width:100%; height:100%; object-fit:cover}
+    .card{
+      background:linear-gradient(180deg, #14153a, #111233);
+      border:1px solid #343569; border-radius:var(--r); padding:24px; box-shadow:var(--shadow)
+    }
+    h1{margin:0 0 10px; font:800 clamp(28px,4.2vw,48px)/1.1 ui-serif, Georgia, serif}
+    .lead{font-size:18px; color:var(--muted); margin:0 0 14px}
+    .pill{display:inline-flex; align-items:center; gap:8px; padding:6px 10px; border-radius:999px;
+      background:#312e81; color:#c7d2fe; font-weight:800}
+
+    /* Sections */
+    section{padding:28px 0}
+    section h2{margin:0 0 8px; font:800 clamp(22px,3vw,30px)/1.2 ui-serif, Georgia, serif}
+    .grid{display:grid; gap:16px}
+    .cols-3{grid-template-columns:repeat(3,1fr)}
+    .cols-2{grid-template-columns:repeat(2,1fr)}
+    @media (max-width:900px){ .hero-wrap{grid-template-columns:1fr} .cols-3,.cols-2{grid-template-columns:1fr} }
+
+    .mini{display:inline-block; padding:4px 10px; border-radius:999px; background:#0e7490; color:#ecfeff; font-size:12px}
+    .card h3{margin:0}
+
+    /* Footer */
+    footer{padding:34px 0 48px; color:#a7a9be; font-size:14px}
+    .sep{height:1px; background:#2f3064; margin:10px 0 18px}
+
+    /* Forms */
+    form{display:grid; gap:10px}
+    input, textarea{
+      padding:10px 12px; border-radius:12px; border:1px solid #343569; background:#0f1021; color:var(--ink)
+    }
+    input:focus, textarea:focus, .btn:focus{outline:3px solid var(--ring); outline-offset:2px}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="container">
+      <nav aria-label="მთავარი ნავიგაცია">
+        <div class="logo">🌌 ანასტასია შარაშიძე <span class="muted">· პორტფოლიო</span></div>
+        <div class="nav">
+          <a href="#about">ჩემ შესახებ</a>
+          <a href="#projects">პროექტები</a>
+          <a href="#skills">უნარები</a>
+          <a href="#contact">კონტაქტი</a>
+          <a class="btn ghost" href="mailto:anastasia9440@din.de">✉️ წერილი</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO (photo left) -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-wrap">
+          <figure class="photo">
+            <img src="assets/me.jpg" alt="ანასტასია შარაშიძე — პროფილის ფოტო">
+          </figure>
+
+          <div class="card">
+            <span class="pill">Linux · Git · GitHub Pages · WSLg</span>
+            <h1>გამარჯობა, მე ვარ ანასტასია შარაშიძე</h1>
+            <p class="lead">საზაფხულო სკოლის ფარგლებში საფუძვლიანად შევისწავლე Linux (Manjaro), ტერმინალი, Git/GitHub და GitHub Pages. ავაწყე სტატიკური საიტები და ვიმუშავე Bash სკრიპტინგზე. გავეცანი WSL/WSLg-ს — Linux-ის გაშვება Windows-ში.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn" href="mailto:anastasia9440@din.de">დამიკავშირდი</a>
+              <a class="btn ghost" href="https://avtotrainer.github.io/taso" target="_blank" rel="noopener">🔗 ჩემი საიტი</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <div class="container">
+        <h2>ჩემ შესახებ</h2>
+        <p class="muted">
+          ჩემი ტექნოლოგიური გზა დაიწყო საზაფხულო სკოლით, სადაც 7 დღის განმავლობაში იმუშავეთ სრულფასოვან Linux გარემოში. სკოლის დაწყებამდე ყველა კომპიუტერზე წინასწარ იყო დაყენებული Manjaro Linux, ხოლო დასრულების შემდეგ დაგვხვდა Windows + WSLg პირობითი გრაფიკული აპებით.
+          პროგრამის განმავლობაში:
+        </p>
+        <ul class="muted">
+          <li>ავაყენე და განვაახლე Manjaro Linux; გავეცანი GNOME გარემოს.</li>
+          <li>საწყისი ტერმინალური ბრძანებები: <code>pwd</code>, <code>ls</code>, <code>cd</code>, <code>mkdir</code>, <code>touch</code>, <code>cat</code>, <code>nano</code>, <code>rm</code>.</li>
+          <li>Google Workspace (Docs, Sheets, Slides), ასევე Chat და Meet საერთო კომუნიკაციისთვის (ჯგუფი: <strong>ira25@din.ge</strong>).</li>
+          <li>Git/GitHub — ვერსიების კონტროლი, რეპოზიტორების მართვა, Pull/Push.</li>
+          <li>GitHub Pages — სტატიკური საიტების გამოქვეყნება.</li>
+          <li>Bash სკრიპტინგი და მცირე ავტომატიზაციები.</li>
+          <li>WSL/WSLg — Linux-ის ინსტრუმენტების გაშვება Windows-ში.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <div class="container">
+        <h2>პროექტები</h2>
+        <p class="muted">შერჩეული ნამუშევრები საზაფხულო სკოლის დროიდან:</p>
+        <div class="grid cols-3">
+          <article class="card">
+            <h3 style="margin:0">📄 პერსონალური გვერდი</h3>
+            <span class="mini">HTML/CSS</span> <span class="mini">GitHub Pages</span>
+            <p class="muted">ერთგვერდიანი საიტი, რომელიც აერთიანებს ბიოს, პროექტებსა და საკონტაქტო ინფორმაციას.</p>
+            <div style="display:flex; gap:10px; flex-wrap:wrap">
+              <a class="btn ghost" href="https://avtotrainer.github.io/taso" target="_blank">Live</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <h3 style="margin:0">🔧 ავტოპუბლიკაციის სკრიპტი</h3>
+            <span class="mini">Bash</span> <span class="mini">Git</span>
+            <p class="muted">მოკლე სკრიპტი, რომელიც commit/push-ს.Automates (timestamp) და ამარტივებს განახლებებს.</p>
+          </article>
+
+          <article class="card">
+            <h3 style="margin:0">🔐 პატარა კრიპტო-დემო</h3>
+            <span class="mini">CLI</span> <span class="mini">SHA-256</span>
+            <p class="muted">ფაილების ჰაშის მიღება და კონტროლი ტერმინალიდან.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="container">
+        <h2>უნარები</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <h3>ტექნოლოგიები</h3>
+            <p class="muted">Linux (Manjaro/Ubuntu) · GNOME · Git · GitHub · GitHub Pages · Bash · WSL/WSLg</p>
+          </div>
+          <div class="card">
+            <h3>რბილი უნარები</h3>
+            <p class="muted">გუნდური მუშაობა · კომუნიკაცია (Google Chat/Meet) · პრეზენტაცია (Slides) · დროის მართვა</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <div class="container">
+        <h2>კონტაქტი</h2>
+        <div class="grid cols-2">
+          <div class="card">
+            <p class="muted">სასურველია ელ-ფოსტაზე მიწერა ან ჩემი საიტის ნახვა.</p>
+            <p>✉️ <a href="mailto:anastasia9440@din.de">anastasia9440@din.de</a></p>
+            <p>🔗 <a href="https://avtotrainer.g
